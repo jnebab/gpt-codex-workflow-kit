@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="luxury" data-lavish-live-reload-root>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AXI-integrated engineering workflow</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}
+    :where(.grid,.flex)>*{min-width:0}:where(p,h1,h2,h3,h4,li,td,th,.badge,.label){overflow-wrap:anywhere}
+    :where(img,svg,video,canvas,iframe){max-width:100%;height:auto}
+    .shell{width:min(1160px,calc(100% - 2rem));margin-inline:auto}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.72rem}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:1rem}
+    .compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .layer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}.section{scroll-margin-top:5rem}
+    .sticky{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:color-mix(in oklab,var(--color-base-100) 88%,transparent)}
+    .mermaid{min-width:760px}.diagram-wrap{overflow-x:auto}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .decision-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.queued{min-height:1.5rem}
+    @media(max-width:900px){.hero-grid,.compare-grid,.decision-grid{grid-template-columns:1fr}.layer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.shell{width:min(100% - 1rem,1160px)}.layer-grid{grid-template-columns:1fr}.mermaid{min-width:650px}}
+  </style>
+</head>
+<body class="bg-base-100 text-base-content">
+  <nav class="sticky border-b border-base-content/10"><div class="shell navbar px-0"><div class="navbar-start"><a class="btn btn-ghost text-lg" href="#top">NEXUS / AXI</a></div><div class="navbar-end hidden md:flex"><ul class="menu menu-horizontal text-sm"><li><a href="#architecture">Architecture</a></li><li><a href="#routing">Routing</a></li><li><a href="#lifecycle">Lifecycle</a></li><li><a href="#decisions">Decisions</a></li></ul></div></div></nav>
+  <main id="top">
+    <section class="shell py-12">
+      <div class="hero-grid">
+        <div class="card card-border bg-base-200"><div class="card-body p-8 lg:p-10"><div class="eyebrow text-primary">Implemented workflow upgrade</div><h1 class="text-4xl lg:text-6xl font-black leading-tight mt-2">AXI for agents. Lavish for humans.</h1><p class="text-lg opacity-80 mt-4 max-w-3xl">The engineering loop now routes machine operations through compact domain AXIs and routes visual decisions through a local, annotatable Lavish review session. Process discipline, source evidence, and tests remain authoritative.</p><div class="flex flex-wrap gap-2 mt-5"><span class="badge badge-primary badge-lg">AXI-first</span><span class="badge badge-secondary badge-lg">Human review gate</span><span class="badge badge-accent badge-lg">Full evidence escape hatch</span></div></div></div>
+        <aside class="card bg-primary text-primary-content"><div class="card-body"><div class="eyebrow opacity-70">What changed</div><h2 class="card-title text-2xl">Portable by default</h2><ul class="space-y-3 text-sm mt-2"><li>✓ Official `$axi` skill installed locally</li><li>✓ Official `$lavish` skill installed locally</li><li>✓ AGENTS routing and security policy added</li><li>✓ Feature and debug loops upgraded</li><li>✓ Complete interface guide added</li></ul><div class="divider opacity-35"></div><p class="text-sm">No global hook or external publishing was enabled.</p></div></aside>
+      </div>
+    </section>
+
+    <section class="shell pb-10">
+      <div class="compare-grid">
+        <article class="card card-border bg-base-200"><div class="card-body"><span class="badge badge-ghost">Before</span><h2 class="card-title">Tools and review were adjacent</h2><ul class="list-disc pl-5 space-y-2 text-sm"><li>Lavish used for selected reports</li><li>Tool choice determined ad hoc</li><li>Plans approved mainly in chat</li><li>No standard evidence escape hatch</li><li>Review session lifecycle implicit</li></ul></div></article>
+        <article class="card bg-secondary text-secondary-content"><div class="card-body"><span class="badge">Target</span><h2 class="card-title">Interfaces are part of the control plane</h2><ul class="list-disc pl-5 space-y-2 text-sm"><li>Domain AXI preferred when capable</li><li>Lavish inserted at visual decision gates</li><li>Layout audit blocks broken review surfaces</li><li>Compact outputs expand when decisions need proof</li><li>Human-ended sessions are never reopened uninvited</li></ul></div></article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section bg-base-200 py-12"><div class="shell"><div class="max-w-3xl"><div class="eyebrow text-primary">01 · Architecture</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Where AXI sits in the workflow</h2><p class="opacity-75 mt-3">AXI optimizes interfaces. It does not replace requirements, reasoning, canonical source, tests, or approval.</p></div><div class="card bg-base-100 mt-6"><div class="card-body diagram-wrap"><pre class="mermaid">flowchart TD
+  U["User task"] --> P{"Process route"}
+  P -->|"Feature"| SP["Superpowers brainstorm + plan"]
+  P -->|"Bug"| DB["Systematic investigation"]
+  SP --> HR{"Visual review useful?"}
+  DB --> HR
+  HR -->|"Yes"| L["Lavish local review AXI"]
+  HR -->|"No"| A["Approval or evidence gate"]
+  L --> A
+  A --> X["TDD execution"]
+  X --> R{"Domain operation"}
+  R --> GH["gh-axi"]
+  R --> BR["chrome-devtools-axi"]
+  R --> NP["npm-axi"]
+  R --> Q["quota-axi"]
+  R --> FB["Fallback CLI / App / MCP"]
+  GH --> V["Canonical verification"]
+  BR --> V
+  NP --> V
+  Q --> V
+  FB --> V
+  V --> C["Review → verify → compound"]
+  C -. "retrieval improves next task" .-> P</pre></div></div><div class="alert alert-warning alert-soft mt-5"><span><strong>Evidence rule:</strong> if a truncated field, hidden schema, aggregate, or compact error could alter the decision, expand the AXI output or inspect the canonical provider response.</span></div></div></section>
+
+    <section id="routing" class="section shell py-12"><div class="max-w-3xl mb-6"><div class="eyebrow text-primary">02 · Routing</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Preferred interfaces and fallbacks</h2></div><div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200"><table class="table table-zebra"><thead><tr><th>Need</th><th>Preferred AXI</th><th>Fallback</th><th>Expand evidence with</th></tr></thead><tbody><tr><td>Human review</td><td><span class="badge badge-primary">lavish-axi</span></td><td>Markdown/chat</td><td>DOM snapshot, local artifact</td></tr><tr><td>GitHub</td><td><span class="badge badge-secondary">gh-axi</span></td><td>GitHub app / gh</td><td>Detail/full or raw gh</td></tr><tr><td>Browser</td><td><span class="badge badge-secondary">chrome-devtools-axi</span></td><td>Browser skill / MCP</td><td>Snapshot, screenshot, console/network</td></tr><tr><td>npm registry</td><td><span class="badge badge-secondary">npm-axi</span></td><td>npm view / official docs</td><td>Full README and metadata</td></tr><tr><td>Agent quota</td><td><span class="badge badge-accent">quota-axi</span></td><td>Provider status</td><td>Raw local/provider source</td></tr><tr><td>Unsupported domain</td><td>Trusted community AXI</td><td>CLI / App / MCP</td><td>Canonical provider response</td></tr></tbody></table></div>
+      <div class="layer-grid mt-6"><div class="card card-border bg-base-200"><div class="card-body p-5"><span class="badge badge-outline">1</span><h3 class="font-bold">Compact</h3><p class="text-sm">TOON, minimal schemas, previews.</p></div></div><div class="card card-border bg-base-200"><div class="card-body p-5"><span class="badge badge-outline">2</span><h3 class="font-bold">Complete enough</h3><p class="text-sm">Totals and cheap derived status prevent retries.</p></div></div><div class="card card-border bg-base-200"><div class="card-body p-5"><span class="badge badge-outline">3</span><h3 class="font-bold">Self-correcting</h3><p class="text-sm">Structured errors, loud flags, actionable help.</p></div></div><div class="card card-border bg-base-200"><div class="card-body p-5"><span class="badge badge-outline">4</span><h3 class="font-bold">Expandable</h3><p class="text-sm">Full/detail escape hatches preserve correctness.</p></div></div></div>
+    </section>
+
+    <section id="lifecycle" class="section bg-base-200 py-12"><div class="shell"><div class="max-w-3xl mb-7"><div class="eyebrow text-primary">03 · Full Lavish interface</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">A review loop, not an HTML handoff</h2></div><ul class="steps steps-vertical lg:steps-horizontal w-full"><li class="step step-primary">Inspect design</li><li class="step step-primary">Load playbooks</li><li class="step step-primary">Author</li><li class="step step-primary">Open</li><li class="step step-primary">Poll</li><li class="step step-primary">Fix layout</li><li class="step step-primary">Apply feedback</li><li class="step step-primary">Reply</li><li class="step step-primary">End</li></ul><div class="grid lg:grid-cols-2 gap-5 mt-7"><div class="mockup-code bg-neutral text-neutral-content"><pre data-prefix="1"><code>npx -y lavish-axi playbook plan</code></pre><pre data-prefix="2"><code>npx -y lavish-axi design</code></pre><pre data-prefix="3"><code>npx -y lavish-axi .lavish/review.html</code></pre><pre data-prefix="4"><code>npx -y lavish-axi poll .lavish/review.html --agent-reply "Review the decision first."</code></pre><pre data-prefix="5"><code>npx -y lavish-axi end .lavish/review.html</code></pre></div><div class="card card-border bg-base-100"><div class="card-body"><h3 class="card-title">Interface guarantees</h3><ul class="space-y-2 text-sm"><li>• Canonical file-path session identity</li><li>• Live reload with scroll preservation</li><li>• Text-range and element annotations</li><li>• Structured choice prompts</li><li>• Editable Mermaid whiteboards</li><li>• Browser-rendered layout audit</li><li>• Agent presence and durable queued feedback</li><li>• Local export; explicit opt-in sharing</li></ul></div></div></div></div></section>
+
+    <section id="decisions" class="section shell py-12"><div class="max-w-3xl mb-7"><div class="eyebrow text-primary">04 · Tune the policy</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Two choices remain yours</h2><p class="opacity-75 mt-3">Selections stay local until you queue each answer, then you can send them together from the Lavish conversation panel.</p></div><div class="decision-grid">
+      <form class="card card-border bg-base-200" data-lavish-question="review-threshold" onsubmit="queueChoice(event,'review-threshold','Review threshold')"><div class="card-body"><h3 class="card-title">Default Lavish threshold</h3><label class="label cursor-pointer justify-start gap-3"><input class="radio radio-primary" type="radio" name="choice" value="balanced" checked><span><strong>Balanced</strong><br><small>Required when visual review materially improves accuracy.</small></span></label><label class="label cursor-pointer justify-start gap-3"><input class="radio radio-primary" type="radio" name="choice" value="strict"><span><strong>Strict</strong><br><small>Required for every non-trivial feature and bug.</small></span></label><label class="label cursor-pointer justify-start gap-3"><input class="radio radio-primary" type="radio" name="choice" value="manual"><span><strong>Manual</strong><br><small>Only when explicitly requested.</small></span></label><div class="card-actions mt-3"><button class="btn btn-primary" type="submit">Queue threshold</button></div><p class="queued text-sm opacity-70" aria-live="polite"></p></div></form>
+      <form class="card card-border bg-base-200" data-lavish-question="session-hooks" onsubmit="queueChoice(event,'session-hooks','Session hooks')"><div class="card-body"><h3 class="card-title">Ambient SessionStart hooks</h3><label class="label cursor-pointer justify-start gap-3"><input class="radio radio-secondary" type="radio" name="choice" value="keep-off" checked><span><strong>Keep off</strong><br><small>Project skills load on demand; no global mutation.</small></span></label><label class="label cursor-pointer justify-start gap-3"><input class="radio radio-secondary" type="radio" name="choice" value="install"><span><strong>Install later</strong><br><small>Surface live Lavish sessions on every agent start.</small></span></label><div class="card-actions mt-3"><button class="btn btn-secondary" type="submit">Queue hook choice</button></div><p class="queued text-sm opacity-70" aria-live="polite"></p></div></form>
+    </div><div class="alert alert-info mt-6"><span>External sharing remains prohibited without explicit permission regardless of these choices.</span></div></section>
+
+    <section class="shell pb-14"><div class="card bg-neutral text-neutral-content"><div class="card-body"><div class="eyebrow opacity-70">Files updated</div><div class="grid md:grid-cols-2 gap-3 mt-3 text-sm mono"><div>AGENTS.md</div><div>docs/agent-workflow.md</div><div>docs/axi-interface.md</div><div>.agents/skills/run-feature-loop/SKILL.md</div><div>.agents/skills/debug-and-compound/SKILL.md</div><div>.agents/skills/axi/SKILL.md</div><div>.agents/skills/lavish/SKILL.md</div><div>.lavish/axi-integrated-workflow.html</div></div></div></div><p class="text-xs opacity-60 mt-4">Research basis: official AXI and Lavish repositories. Benchmark claims are upstream-reported; this artifact focuses on interface design and workflow integration.</p></section>
+  </main>
+  <script>
+    function queueChoice(event,key,label){event.preventDefault();const form=event.currentTarget;const choice=new FormData(form).get('choice');if(!choice)return;const prompt=`Set ${label.toLowerCase()} to ${choice} and update the AXI workflow files consistently.`;if(window.lavish?.queuePrompt){window.lavish.queuePrompt(prompt,{tag:'choice',text:`${label}: ${choice}`,queueKey:key,element:form,data:{question:key,answer:choice}});form.querySelector('.queued').textContent=`Queued: ${choice}. Use Send to Agent when ready.`}else{form.querySelector('.queued').textContent=`Selected locally: ${choice}. Open through Lavish to queue feedback.`}}
+  </script>
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.15.0/dist/mermaid.esm.min.mjs";
+    const darkQuery=window.matchMedia("(prefers-color-scheme: dark)");const paint=document.createElement("canvas").getContext("2d");
+    function rgba(c){paint.clearRect(0,0,1,1);paint.fillStyle="#000";paint.fillStyle=c;paint.fillRect(0,0,1,1);return paint.getImageData(0,0,1,1).data}
+    function pageIsDark(){const c=rgba(getComputedStyle(document.body).backgroundColor);return(.2126*c[0]+.7152*c[1]+.0722*c[2])/255<.5}
+    const diagrams=[...document.querySelectorAll('.mermaid')].map(el=>({el,src:el.textContent}));let applied;async function render(){const theme=pageIsDark()?'dark':'default';if(theme===applied)return;mermaid.initialize({startOnLoad:false,theme,securityLevel:'strict'});for(const d of diagrams){d.el.removeAttribute('data-processed');d.el.textContent=d.src}await mermaid.run({nodes:diagrams.map(d=>d.el)});applied=theme}
+    if(document.readyState==='complete')render();else window.addEventListener('load',render,{once:true});darkQuery.addEventListener('change',render);new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class','style']});
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compound Learning"
+  short_description: "Turn solved work into reusable project memory"
+  default_prompt: "Use $compound-learning to capture this solved task as concise, searchable project knowledge."

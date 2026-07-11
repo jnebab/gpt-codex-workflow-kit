@@ -1,0 +1,10 @@
+# Agent-generated, reproducible, or machine-local state
+.DS_Store
+graphify-out/
+.headroom/
+.rtk/
+.lavish/*.state.json
+
+# Keep durable review artifacts and project knowledge
+!.lavish/*.html
+!docs/solutions/**/*.md

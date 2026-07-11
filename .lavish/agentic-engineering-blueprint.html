@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" data-theme="luxury">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus Agentic Engineering Blueprint</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}
+    :where(.grid,.flex)>*{min-width:0}:where(p,h1,h2,h3,h4,li,td,th,.badge){overflow-wrap:anywhere}
+    :where(img,svg,canvas,iframe){max-width:100%;height:auto}
+    .shell{width:min(1180px,calc(100% - 2rem));margin-inline:auto}.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.72rem}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:1.25rem}
+    .repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .phase-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+    .metric{font-variant-numeric:tabular-nums}.source-note{font-size:.78rem;opacity:.72}
+    .sticky-nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in oklab,var(--color-base-100) 88%,transparent)}
+    .section-anchor{scroll-margin-top:5.5rem}.diagram-wrap{overflow-x:auto}.mermaid{min-width:760px}
+    .tagline{max-width:70ch}.accent-line{border-left:3px solid var(--color-primary);padding-left:1rem}
+    h1{padding-bottom:.08em}.flow-panel[hidden]{display:none}
+    .decision{background:linear-gradient(135deg,color-mix(in oklab,var(--color-primary) 14%,var(--color-base-200)),var(--color-base-200))}
+    code{white-space:normal}.file-tree{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;line-height:1.8}
+    @media(max-width:900px){.hero-grid,.repo-grid{grid-template-columns:1fr}.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.shell{width:min(100% - 1rem,1180px)}.phase-grid{grid-template-columns:1fr}.mermaid{min-width:660px}}
+  </style>
+</head>
+<body class="bg-base-100 text-base-content">
+  <nav class="sticky-nav border-b border-base-content/10">
+    <div class="shell navbar px-0">
+      <div class="navbar-start"><a href="#top" class="btn btn-ghost text-lg">NEXUS / AGENT OPS</a></div>
+      <div class="navbar-end hidden md:flex">
+        <ul class="menu menu-horizontal text-sm">
+          <li><a href="#findings">Research</a></li><li><a href="#architecture">Architecture</a></li>
+          <li><a href="#workflow">Workflow</a></li><li><a href="#setup">Setup</a></li><li><a href="#files">Files</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="shell py-12 lg:py-18">
+      <div class="hero-grid">
+        <div class="card card-border bg-base-200">
+          <div class="card-body p-7 lg:p-10">
+            <div class="eyebrow text-primary">Research synthesis · July 2026</div>
+            <h1 class="text-4xl lg:text-6xl font-black leading-[1.02] mt-3">A disciplined agent that gets smarter every time it ships.</h1>
+            <p class="tagline text-lg opacity-80 mt-5">The target is not “maximum autonomy.” It is <strong>verified autonomy with compounding recall</strong>: mandatory design and investigation gates, minimal implementation, concise I/O, and durable knowledge that future tasks retrieve before rediscovering.</p>
+            <div class="flex flex-wrap gap-2 mt-6">
+              <span class="badge badge-primary badge-lg">Process first</span>
+              <span class="badge badge-secondary badge-lg">Evidence preserved</span>
+              <span class="badge badge-accent badge-lg">Learning compounds</span>
+              <span class="badge badge-outline badge-lg">Tokens measured</span>
+            </div>
+          </div>
+        </div>
+        <aside class="card bg-primary text-primary-content">
+          <div class="card-body">
+            <div class="eyebrow opacity-75">Recommendation</div>
+            <h2 class="card-title text-2xl">Use a layered stack</h2>
+            <p>No single upstream project covers process discipline, structural recall, durable learning, tool compression, and code restraint.</p>
+            <div class="divider opacity-35"></div>
+            <ol class="space-y-3 text-sm">
+              <li><strong>1.</strong> Superpowers owns gates.</li>
+              <li><strong>2.</strong> Compound Engineering owns the learning loop.</li>
+              <li><strong>3.</strong> Graphify navigates structure.</li>
+              <li><strong>4.</strong> RTK and selective Headroom shrink tool context.</li>
+              <li><strong>5.</strong> Ponytail shrinks code; Caveman shrinks ceremony.</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+      <div class="stats stats-vertical lg:stats-horizontal shadow w-full mt-6 bg-base-200">
+        <div class="stat"><div class="stat-title">Upstreams studied</div><div class="stat-value metric">7</div><div class="stat-desc">Official repositories</div></div>
+        <div class="stat"><div class="stat-title">Local skills created</div><div class="stat-value metric">4</div><div class="stat-desc">Progressively disclosed</div></div>
+        <div class="stat"><div class="stat-title">Hard workflow gates</div><div class="stat-value metric">5</div><div class="stat-desc">Design → evidence → tests → verify → learn</div></div>
+        <div class="stat"><div class="stat-title">North-star metric</div><div class="stat-value text-2xl">Verified work</div><div class="stat-desc">Per unit time and cost</div></div>
+      </div>
+    </section>
+
+    <section id="findings" class="section-anchor shell py-10">
+      <div class="max-w-3xl mb-7"><div class="eyebrow text-primary">01 · Findings</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">What each repository contributes</h2><p class="opacity-75 mt-3">Claims below are reported by the upstream projects and should be validated on your own workload before enabling globally.</p></div>
+      <div class="repo-grid">
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Superpowers</h3><span class="badge badge-primary">Core</span></div><p>Mandatory methodology: brainstorm before code, write executable plans, use red-green-refactor, perform staged review, and verify before completion.</p><div class="accent-line text-sm"><strong>Adopt:</strong> the lifecycle gates and explicit design approval.<br><strong>Avoid:</strong> duplicating its long procedures inside always-on instructions.</div><a class="link link-primary text-sm" href="https://github.com/obra/superpowers">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Compound Engineering</h3><span class="badge badge-primary">Core</span></div><p>Closes the loop: brainstorm, plan, work, simplify, review, then write reusable solutions that ground the next cycle.</p><div class="accent-line text-sm"><strong>Adopt:</strong> solution notes, refresh/supersede behavior, and learning retrieval before planning.<br><strong>Avoid:</strong> capturing session diaries or unverified guesses.</div><a class="link link-primary text-sm" href="https://github.com/everyinc/compound-engineering-plugin">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Graphify</h3><span class="badge badge-secondary">Recall</span></div><p>Builds a local AST-derived knowledge graph across code and related artifacts, with explainable extracted versus inferred edges and path queries.</p><div class="accent-line text-sm"><strong>Adopt:</strong> graph-first navigation and post-commit refresh.<br><strong>Guardrail:</strong> inferred relationships guide search; canonical source proves changes.</div><a class="link link-primary text-sm" href="https://github.com/Graphify-Labs/graphify">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">RTK</h3><span class="badge badge-secondary">I/O</span></div><p>A Rust CLI proxy that filters, groups, truncates, and deduplicates common development command output while keeping raw escape hatches.</p><div class="accent-line text-sm"><strong>Adopt:</strong> compact git, test, lint, build, and log commands plus savings telemetry.<br><strong>Guardrail:</strong> switch to verbose/raw output when evidence is absent.</div><a class="link link-primary text-sm" href="https://github.com/rtk-ai/rtk">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Headroom</h3><span class="badge badge-warning">Pilot</span></div><p>Compresses tool output, files, RAG chunks, and history using content-aware routing, with reversible retrieval and cross-agent memory.</p><div class="accent-line text-sm"><strong>Adopt selectively:</strong> noisy structured outputs and reversible compression.<br><strong>Risk:</strong> stack overlap with RTK; coding-agent savings reported lower than JSON savings.</div><a class="link link-primary text-sm" href="https://github.com/headroomlabs-ai/headroom">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Ponytail</h3><span class="badge badge-accent">Restraint</span></div><p>A “lazy senior” ruleset that prioritizes deletion, native capabilities, and the least code that safely solves the task.</p><div class="accent-line text-sm"><strong>Adopt:</strong> simplify-before-review and diff audits for over-engineering.<br><strong>Guardrail:</strong> never trade safety, observability, or tests for fewer lines.</div><a class="link link-primary text-sm" href="https://github.com/DietrichGebert/ponytail">Official repository ↗</a></div></article>
+        <article class="card card-border bg-base-200 md:col-span-2"><div class="card-body"><div class="flex justify-between gap-3"><h3 class="card-title">Caveman</h3><span class="badge badge-accent">Communication</span></div><p>Reduces output-token ceremony through short fragments while preserving code, commands, and errors exactly. Its strongest idea is surface-specific compression: make the mouth smaller, not the reasoning.</p><div class="accent-line text-sm"><strong>Adopt:</strong> terse progress and final updates with evidence intact.<br><strong>Avoid:</strong> forcing stylized prose where nuance, user empathy, or safety explanation matters.</div><a class="link link-primary text-sm" href="https://github.com/JuliusBrussee/caveman">Official repository ↗</a></div></article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section-anchor bg-base-200 py-12 mt-8">
+      <div class="shell">
+        <div class="max-w-3xl"><div class="eyebrow text-primary">02 · Architecture</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Separate control, knowledge, and compression</h2><p class="opacity-75 mt-3">The architecture prevents token tools from weakening correctness gates and prevents memory tools from becoming unverified truth.</p></div>
+        <div class="diagram-wrap card bg-base-100 mt-7"><div class="card-body">
+          <pre class="mermaid">flowchart TD
+    U["Task arrives"] --> R{"Route by intent"}
+    R -->|"Feature"| B["Superpowers brainstorming"]
+    R -->|"Bug"| D["Systematic investigation"]
+    B --> A["Approved design"]
+    D --> P["Proven root cause"]
+    A --> PL["Executable plan"]
+    P --> PL
+    PL --> T["TDD execution"]
+    T --> S["Ponytail simplify"]
+    S --> V["Review + verification"]
+    V --> C["Compound solution note"]
+    C --> K[("Solution index + Graphify")]
+    K -. "retrieve first" .-> R
+    RTK["RTK / Headroom"] -. "compact tool context" .-> D
+    RTK -. "compact tool context" .-> T
+    CV["Concise output"] -. "shrink ceremony" .-> U</pre>
+        </div></div>
+        <div class="alert alert-warning alert-soft mt-6"><span><strong>Key boundary:</strong> compression and graph inference are accelerators, not authorities. Raw tool output and canonical source remain retrievable until verification is complete.</span></div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section-anchor shell py-12">
+      <div class="max-w-3xl mb-7"><div class="eyebrow text-primary">03 · Operating workflow</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Two entrances, one compounding exit</h2></div>
+      <div role="tablist" aria-label="Engineering workflows" class="tabs tabs-box w-fit mb-3">
+        <button type="button" role="tab" aria-selected="true" aria-controls="feature-panel" id="feature-tab" class="tab tab-active" data-flow-tab="feature-panel">Feature loop</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="bug-panel" id="bug-tab" class="tab" data-flow-tab="bug-panel">Bug loop</button>
+      </div>
+      <div id="feature-panel" role="tabpanel" aria-labelledby="feature-tab" class="flow-panel bg-base-200 border border-base-300 p-6 rounded-box">
+          <ul class="steps steps-vertical lg:steps-horizontal w-full">
+            <li class="step step-primary">Retrieve</li><li class="step step-primary">Brainstorm</li><li class="step step-primary">Approve</li><li class="step step-primary">Plan</li><li class="step step-primary">TDD</li><li class="step step-primary">Simplify</li><li class="step step-primary">Review</li><li class="step step-primary">Verify</li><li class="step step-primary">Compound</li>
+          </ul>
+          <p class="mt-6">No implementation before approved design. The plan identifies exact files, tests, ordered tasks, and verification. Execution uses the smallest safe change; review checks design compliance before code quality.</p>
+      </div>
+      <div id="bug-panel" role="tabpanel" aria-labelledby="bug-tab" class="flow-panel bg-base-200 border border-base-300 p-6 rounded-box" hidden>
+          <ul class="steps steps-vertical lg:steps-horizontal w-full">
+            <li class="step step-secondary">Retrieve</li><li class="step step-secondary">Reproduce</li><li class="step step-secondary">Bound</li><li class="step step-secondary">Hypothesize</li><li class="step step-secondary">Prove</li><li class="step step-secondary">Regression test</li><li class="step step-secondary">Fix</li><li class="step step-secondary">Verify</li><li class="step step-secondary">Compound</li>
+          </ul>
+          <p class="mt-6">No fix before reproduction or an explicit evidence gap. Hypotheses name discriminating observations. The regression test must fail for the original cause, then pass after the minimal repair.</p>
+      </div>
+      <div class="decision card mt-7"><div class="card-body"><h3 class="card-title">Task completion contract</h3><div class="grid md:grid-cols-2 gap-4 text-sm"><ul class="list-disc pl-5 space-y-2"><li>Approved scope implemented</li><li>Focused and affected checks pass</li><li>Diff reviewed for unnecessary code</li></ul><ul class="list-disc pl-5 space-y-2"><li>Reusable learning captured or explicitly not applicable</li><li>Remaining risks named</li><li>Evidence and file paths in handoff</li></ul></div></div></div>
+    </section>
+
+    <section id="setup" class="section-anchor bg-base-200 py-12">
+      <div class="shell">
+        <div class="max-w-3xl mb-7"><div class="eyebrow text-primary">04 · Adoption plan</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Install in layers, measure each layer</h2><p class="opacity-75 mt-3">A “100% agentic” environment should earn autonomy through acceptance tests. Do not enable every hook and compressor on day one.</p></div>
+        <div class="phase-grid">
+          <article class="card card-border bg-base-100"><div class="card-body"><span class="badge badge-primary">Phase 1</span><h3 class="card-title">Contract</h3><p class="text-sm">Commit `AGENTS.md`, four local skills, solution index, and generated-state ignore rules.</p><div class="card-actions"><span class="badge badge-success badge-soft">Built now</span></div></div></article>
+          <article class="card card-border bg-base-100"><div class="card-body"><span class="badge badge-primary">Phase 2</span><h3 class="card-title">Process</h3><p class="text-sm">Install Superpowers and Compound Engineering. Test feature and bug routing before any token optimization.</p><div class="card-actions"><span class="badge badge-warning badge-soft">Install next</span></div></div></article>
+          <article class="card card-border bg-base-100"><div class="card-body"><span class="badge badge-secondary">Phase 3</span><h3 class="card-title">Recall</h3><p class="text-sm">Install Graphify, build baseline map, refresh after meaningful commits, and verify inferred edges.</p><div class="card-actions"><span class="badge badge-warning badge-soft">Pilot</span></div></div></article>
+          <article class="card card-border bg-base-100"><div class="card-body"><span class="badge badge-secondary">Phase 4</span><h3 class="card-title">Efficiency</h3><p class="text-sm">Enable RTK first, then pilot Headroom independently; add Ponytail and concise-output policy last.</p><div class="card-actions"><span class="badge badge-warning badge-soft">Measure</span></div></div></article>
+        </div>
+        <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-100 mt-7">
+          <table class="table table-zebra">
+            <thead><tr><th>Layer</th><th>Acceptance test</th><th>Metric</th><th>Rollback trigger</th></tr></thead>
+            <tbody>
+              <tr><td>Superpowers</td><td>Feature prompt triggers brainstorming before edits</td><td>Gate compliance</td><td>Agent edits before approval</td></tr>
+              <tr><td>Compound learning</td><td>Next related task retrieves the right note first</td><td>Reuse rate, note precision</td><td>Stale or contradictory guidance</td></tr>
+              <tr><td>Graphify</td><td>Queries identify correct boundaries and paths</td><td>Files read before first correct hypothesis</td><td>Inferred edges treated as fact</td></tr>
+              <tr><td>RTK</td><td>Compact output preserves every actionable failure</td><td>Tool tokens, retrieval fallbacks</td><td>Missing diagnostic evidence</td></tr>
+              <tr><td>Headroom</td><td>Reversible retrieval restores omitted originals</td><td>End-to-end cost, retries</td><td>More retries or lower completion</td></tr>
+              <tr><td>Ponytail/Caveman</td><td>Smaller diff and replies preserve safety and evidence</td><td>LOC, review findings, output tokens</td><td>Ambiguity or removed safeguards</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="files" class="section-anchor shell py-12">
+      <div class="max-w-3xl mb-7"><div class="eyebrow text-primary">05 · Deliverables</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">The greenfield repository now has its control plane</h2></div>
+      <div class="grid lg:grid-cols-2 gap-5">
+        <div class="mockup-code bg-neutral text-neutral-content">
+          <pre data-prefix=""><code class="file-tree">AGENTS.md
+.agents/skills/
+├── run-feature-loop/
+├── debug-and-compound/
+├── compound-learning/
+└── manage-context-budget/
+docs/
+├── agent-workflow.md
+└── solutions/index.md
+.gitignore
+.lavish/agentic-engineering-blueprint.html</code></pre>
+        </div>
+        <div class="card card-border bg-base-200"><div class="card-body"><h3 class="card-title">Why this structure is token-efficient</h3><ul class="space-y-3 text-sm"><li><strong>AGENTS.md routes; it does not teach.</strong> Always-on context remains compact.</li><li><strong>Skills load on demand.</strong> Feature, debug, memory, and context procedures do not compete every turn.</li><li><strong>References are one level deep.</strong> Detailed gates and templates load only when needed.</li><li><strong>Knowledge has an index.</strong> Agents search one small file before opening notes or source.</li><li><strong>Generated maps stay generated.</strong> Canonical knowledge remains source plus verified solution notes.</li></ul></div></div>
+      </div>
+      <div class="alert alert-info mt-7"><span><strong>Important:</strong> external tools were researched but not silently installed or enabled. Global hooks, proxies, and plugins affect other projects, so the blueprint stages those changes behind explicit installation and validation.</span></div>
+    </section>
+
+    <section class="shell pb-14">
+      <div class="card bg-neutral text-neutral-content"><div class="card-body lg:flex-row lg:items-center lg:justify-between gap-5"><div><div class="eyebrow opacity-70">Final position</div><h2 class="card-title text-2xl mt-2">Autonomy is an outcome of trustworthy gates—not fewer prompts.</h2><p class="opacity-75 mt-2">Once the acceptance tests pass, this loop can run for long stretches without sacrificing design intent, evidence, or future maintainability.</p></div><a href="#top" class="btn btn-primary shrink-0">Back to top</a></div></div>
+      <p class="source-note mt-5">Research basis: official GitHub repositories linked in each finding. Repository-reported benchmark claims were treated as directional, not independently verified. Artifact generated for an empty greenfield workspace.</p>
+    </section>
+  </main>
+
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.15.0/dist/mermaid.esm.min.mjs";
+    const darkQuery=window.matchMedia("(prefers-color-scheme: dark)");
+    const paint=document.createElement("canvas").getContext("2d");
+    function rgba(c){paint.clearRect(0,0,1,1);paint.fillStyle="#000";paint.fillStyle=c;paint.fillRect(0,0,1,1);return paint.getImageData(0,0,1,1).data}
+    function dark(){const c=rgba(getComputedStyle(document.body).backgroundColor);return(.2126*c[0]+.7152*c[1]+.0722*c[2])/255<.5}
+    const diagrams=[...document.querySelectorAll(".mermaid")].map(el=>({el,src:el.textContent}));let applied;
+    async function render(){const theme=dark()?"dark":"default";if(theme===applied)return;mermaid.initialize({startOnLoad:false,theme,securityLevel:"strict"});for(const d of diagrams){d.el.removeAttribute("data-processed");d.el.textContent=d.src}await mermaid.run({nodes:diagrams.map(d=>d.el)});applied=theme}
+    window.addEventListener("load",render,{once:true});darkQuery.addEventListener("change",render);new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme","class"]});
+    for(const tab of document.querySelectorAll("[data-flow-tab]")){tab.addEventListener("click",()=>{for(const candidate of document.querySelectorAll("[data-flow-tab]")){const active=candidate===tab;candidate.classList.toggle("tab-active",active);candidate.setAttribute("aria-selected",String(active));document.getElementById(candidate.dataset.flowTab).hidden=!active}})}
+  </script>
+</body>
+</html>

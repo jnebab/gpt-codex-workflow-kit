@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Budget"
+  short_description: "Route context for high signal and low tokens"
+  default_prompt: "Use $manage-context-budget to gather only the context needed for this task while preserving evidence."

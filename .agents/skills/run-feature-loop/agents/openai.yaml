@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Delivery Loop"
+  short_description: "Design, build, review, and retain learnings"
+  default_prompt: "Use $run-feature-loop to deliver this feature from approved design through verified implementation and compounding."

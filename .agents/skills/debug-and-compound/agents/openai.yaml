@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debug and Compound"
+  short_description: "Investigate bugs, verify fixes, retain evidence"
+  default_prompt: "Use $debug-and-compound to reproduce this bug, trace its root cause, fix it, and retain the learning."
