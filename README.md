@@ -39,6 +39,27 @@ The installer refuses to replace existing files or links. Resolve conflicts expl
 
 This links `AGENTS.md` and the skill directories into that project. Existing destinations are preserved and reported.
 
+## Global convenience command
+
+When the command link is installed, use the workflow from any folder:
+
+```sh
+gpt-codex-workflow-kit install .
+gpt-codex-workflow-kit status .
+gpt-codex-workflow-kit remove .
+```
+
+Additional commands:
+
+```sh
+gpt-codex-workflow-kit global
+gpt-codex-workflow-kit global-remove
+gpt-codex-workflow-kit path
+gpt-codex-workflow-kit help
+```
+
+The install and status folder defaults to the current directory, so `gpt-codex-workflow-kit install` is sufficient when already inside the target project.
+
 ## Remove links
 
 ```sh
