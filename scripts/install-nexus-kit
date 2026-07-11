@@ -12,16 +12,16 @@ INSTALLER="$ROOT/scripts/install-workflow.sh"
 
 usage() {
   cat <<'EOF'
-GPT Codex Workflow Kit
+Nexus Workflow Kit
 
 Usage:
-  gpt-codex-workflow-kit install [folder]
-  gpt-codex-workflow-kit remove [folder]
-  gpt-codex-workflow-kit global
-  gpt-codex-workflow-kit global-remove
-  gpt-codex-workflow-kit status [folder]
-  gpt-codex-workflow-kit path
-  gpt-codex-workflow-kit help
+  install-nexus-kit install [folder]
+  install-nexus-kit remove [folder]
+  install-nexus-kit global
+  install-nexus-kit global-remove
+  install-nexus-kit status [folder]
+  install-nexus-kit path
+  install-nexus-kit help
 
 The folder defaults to the current working directory.
 Existing files and unrelated links are never overwritten or removed.
